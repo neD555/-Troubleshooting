@@ -1,4 +1,5 @@
-Задание. При деплое приложение web-consumer не может подключиться к auth-db. Необходимо это исправить
+### Задание. 
+При деплое приложение web-consumer не может подключиться к auth-db. Необходимо это исправить
 1.Установить приложение по команде:
 
 kubectl apply -f https://raw.githubusercontent.com/netology-code/kuber-homeworks/main/3.5/files/task.yaml
